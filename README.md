@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Procter & Gamble (P&G) is one of the world's largest consumer goods companies, with a portfolio of trusted brands across beauty, grooming, health care, fabric and home care, and baby, feminine, and family care. P&G operates an API Marketplace at developer.pg.com that provides partners, suppliers, and developers with programmatic access to P&G systems for integrating with the company's supply chain, product data, and business operations.
+Procter & Gamble (P&G) is a global leader in consumer goods, offering a broad portfolio of trusted brands across beauty, grooming, health care, fabric and home care, as well as baby, feminine, and family care. The company runs an API Marketplace at developer.pg.com, giving partners, suppliers, and developers programmatic access to its supply chain, product data, and business operations. The corporate website (us.pg.com) details its brands, sustainability initiatives, governance, investor relations, and community impact, reflecting P&G's commitment to innovation, responsible sourcing, and consumer safety.
 
 **Areas:** Consumer Goods · Manufacturing · Retail · Supply Chain · Fortune 100 · Consumer Packaged Goods
 
@@ -86,7 +86,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Procter And Gamble Agentic Access](https://apis.io/agentic-access/procter-and-gamble/procter-and-gamble-agentic-access/)
+- [Procter & Gamble Agentic Access](https://apis.io/agentic-access/procter-and-gamble/procter-and-gamble-agentic-access/)
 
 #### Collections (4)
 
@@ -97,43 +97,92 @@ Postman and Open Collection request collections.
 - [Procter & Gamble API Marketplace Orders Products API](https://apis.io/collections/procter-and-gamble/open-procter-and-gamble-products-api/)
 - [Procter & Gamble API Marketplace Orders Supply Chain API](https://apis.io/collections/procter-and-gamble/open-procter-and-gamble-supply-chain-api/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Procter & Gamble API Rules](https://apis.io/rules/procter-and-gamble/procter-and-gamble-rules/)
+
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Procter And Gamble Authentication](https://apis.io/security/procter-and-gamble/procter-and-gamble-authentication/)
-- [Procter And Gamble Domain Security](https://apis.io/security/procter-and-gamble/procter-and-gamble-domain-security/)
-- [Procter And Gamble Vulnerability Disclosure](https://apis.io/security/procter-and-gamble/procter-and-gamble-vulnerability-disclosure/)
+- [Procter & Gamble Authentication](https://apis.io/security/procter-and-gamble/procter-and-gamble-authentication/)
+- [Procter & Gamble Domain Security](https://apis.io/security/procter-and-gamble/procter-and-gamble-domain-security/)
+- [Procter & Gamble Vulnerability Disclosure](https://apis.io/security/procter-and-gamble/procter-and-gamble-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Procter And Gamble Plans Pricing](https://apis.io/plans/procter-and-gamble/procter-and-gamble-plans-pricing/)
+- [Procter & Gamble Plans Pricing](https://apis.io/plans/procter-and-gamble/procter-and-gamble-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Procter And Gamble Rate Limits](https://apis.io/rate-limits/procter-and-gamble/procter-and-gamble-rate-limits/)
+- [Procter & Gamble Rate Limits](https://apis.io/rate-limits/procter-and-gamble/procter-and-gamble-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Procter And Gamble Finops](https://apis.io/finops/procter-and-gamble/procter-and-gamble-finops/)
+- [Procter & Gamble Finops](https://apis.io/finops/procter-and-gamble/procter-and-gamble-finops/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
+- [Website](https://us.pg.com/)
 - [GitHub](https://github.com/procter-gamble)
 
 ## API Evangelist rating
 
-**Unrated** — no public website could be reached for this company, so there was almost nothing to measure and nothing a reader could check.
+**Kin Score 28.9** — thin · rubric 0.30.0 · scored 2026-12-05
 
-This is not a score of zero. No rating is published for this company. If that is wrong because something public exists that we missed, say so on this repository or email [info@apievangelist.com](mailto:info@apievangelist.com) and it will be re-run — free, and no justification needed.
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 50.7 |
+| Contract governance | 13.6 |
+| Operational transparency | 19.0 |
+| Developer ergonomics | 21.4 |
+| Access clarity | 4.3 |
+
+**Agent readiness 20.2** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | na |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | na |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | na |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 17.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/procter-and-gamble/](https://apis.io/providers/procter-and-gamble/).
 
 ## How this profile is made
 
